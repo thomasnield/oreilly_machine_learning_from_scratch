@@ -1,0 +1,22 @@
+[project]
+name = "oreilly-machine-learning-from-scratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "thomasnield", email = "thomasnield@live.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+oreilly-machine-learning-from-scratch = "oreilly_machine_learning_from_scratch:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
