@@ -8,11 +8,13 @@ import numpy as np
 def f(x):
     return 3 * x**2 + 20
 
-data = pd.DataFrame(columns=["x", "y"])
+rows = []
 
 for i in range(1000):
     x = round(uniform(1, 20), 2)
-    data = data.append(pd.DataFrame(columns=["x", "y"], data=[[x, round(f(x) + normalvariate(0, 50), 2)]]))
+    rows.append([x, round(f(x) + normalvariate(0, 50), 2)])
+
+data = pd.DataFrame(columns=["x", "y"], data=rows)
 
 data.to_csv("input_data.csv")
 

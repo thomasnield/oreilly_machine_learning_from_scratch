@@ -13,7 +13,7 @@ class BankTransaction:
         self.category = category
 
 
-bank_transactions = [(BankTransaction(row[0], row[1], row[2], row[3])) for index, row in
+bank_transactions = [(BankTransaction(row.iloc[0], row.iloc[1], row.iloc[2], row.iloc[3])) for index, row in
                      pd.read_csv("https://tinyurl.com/yy38e9jj").iterrows()]
 
 categories = set(bt.category for bt in bank_transactions)

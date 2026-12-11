@@ -1,4 +1,5 @@
 
+import math
 import random
 
 import numpy as np
@@ -48,14 +49,14 @@ for i in range(iterations):
 
 # Print best result
 print("1.0 / (1 + exp(-({0} + {1}*s + {2}*a + {3}*p + {4}*y))".format(betas[0],betas[1],betas[2],betas[3],betas[4]))
-print("BEST LIKELIHOOD: {0}".format(np.math.exp(best_likelihood)))
+print("BEST LIKELIHOOD: {0}".format(math.exp(best_likelihood)))
 
 
 # Interact and test with new employee data
 
 def predict_probability(sex, age, promotions, years_employed):
     x = -(betas[0] + (betas[1] * sex) + (betas[2] * age) + (betas[3] * promotions) + (betas[4] * years_employed))
-    odds = np.math.exp(x)
+    odds = math.exp(x)
     p = 1.0 / (1.0 + odds)
     return p
 

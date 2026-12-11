@@ -8,11 +8,13 @@ from random import uniform, normalvariate, randint
 def f(x):
     return 4 * (x - 3) ** 2 + 50
 
-data = pd.DataFrame(columns=["x", "y"])
+rows = []
 
 for i in range(1000):
     x = round(uniform(1, 20), 2)
-    data = data.append(pd.DataFrame(columns=["x", "y"], data=[[x, round(f(x) + normalvariate(0, 50), 2)]]))
+    rows.append([x, round(f(x) + normalvariate(0, 50), 2)])
+
+data = pd.DataFrame(columns=["x", "y"], data=rows)
 
 # Input data
 X = data.iloc[:, 0]

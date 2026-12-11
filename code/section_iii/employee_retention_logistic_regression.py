@@ -15,7 +15,7 @@ class EmployeeRetention:
         self.did_quit = did_quit
 
 
-employee_data = [(EmployeeRetention(row[0], row[1], row[2], row[3], row[4])) for index, row in
+employee_data = [(EmployeeRetention(row.iloc[0], row.iloc[1], row.iloc[2], row.iloc[3], row.iloc[4])) for index, row in
                  pd.read_csv("https://tinyurl.com/y6r7qjrp").iterrows()]
 
 

@@ -10,7 +10,7 @@ class WeatherItem:
         self.good_weather_ind = good_weather_ind
 
 
-all_samples = [(WeatherItem(row[0], row[1], row[2], row[3], row[4])) for index, row in
+all_samples = [(WeatherItem(row.iloc[0], row.iloc[1], row.iloc[2], row.iloc[3], row.iloc[4])) for index, row in
                pd.read_csv("https://tinyurl.com/y6o42f7v").iterrows()]
 
 
