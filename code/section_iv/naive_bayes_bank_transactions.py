@@ -67,7 +67,7 @@ def probability_for_category(memo, category):
             if w in message_words:
                 total_positive_probability += math.log(prob_word_appears_in_category(w))
             else:
-                total_positive_probability += math.log(1.0 - prob_word_not_appears_in_category(w))
+                total_positive_probability += math.log(1.0 - prob_word_appears_in_category(w))
 
         total_negative_probability = 0.0
         for w in all_word_counts:

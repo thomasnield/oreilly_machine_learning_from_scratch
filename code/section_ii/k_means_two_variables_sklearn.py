@@ -7,7 +7,7 @@ from sklearn.cluster import KMeans
 # https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
 
 # Declare point array
-points = pd.read_csv("https://tinyurl.com/y25lvxug")
+points = pd.read_csv("https://tinyurl.com/y25lvxug").values
 
 # Cluster points
 kmeans = KMeans(n_clusters=4).fit(points)
